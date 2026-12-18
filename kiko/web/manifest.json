@@ -1,0 +1,12 @@
+{
+    "name": "KIKO CARE",
+    "short_name": "KIKO CARE",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0B2347",
+    "theme_color": "#155EEF",
+    "description": "KIKO CARE Hospital Management System",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": []
+}
